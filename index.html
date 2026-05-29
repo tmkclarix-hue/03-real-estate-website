@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Purple Roof</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>WHERE GLOBAL<br>CONNECTIONS</h1>
+            <p>Meet Exceptional Opportunities</p>
+
+            <div class="hero-buttons">
+                <button>Advertise a Property</button>
+                <button>Search a Property</button>
+                <button class="primary">Apply for Mortgage</button>
+            </div>
+        </div>
+        
+        
+    </section>
+    <!-- LATEST PROPERTIES SECTION -->
+<section class="properties">
+    <h2>Latest Properties</h2>
+    <p class="subtitle">Explore Your Dream Destination</p>
+
+    <div class="property-grid">
+
+        <div class="property-card" data-country="sri-lanka">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+            <div class="property-info">
+                <h3>Apartment</h3>
+                <p class="price">1,500,000 LKR</p>
+                <p>3 Beds • 2 Baths • 1000 Sqft</p>
+                <div class="filter-buttons">
+                    <button onclick="filterProperties('all')" class="active">All</button>
+                    <button onclick="filterProperties('sri-lanka')">Sri Lanka</button>
+                </div>
+
+                <button>View Details</button>
+            </div>
+        </div>
+
+        <div class="property-card" data-country="sri-lanka">
+            <img src="https://images.unsplash.com/photo-1572120360610-d971b9b78825">
+            <div class="property-info">
+                <h3>Villa</h3>
+                <p class="price">5,000,000 LKR</p>
+                <p>5 Beds • 4 Baths • 4000 Sqft</p>
+                <div class="filter-buttons">
+                    <button onclick="filterProperties('all')" class="active">All</button>
+                    <button onclick="filterProperties('sri-lanka')">Sri Lanka</button>
+                </div>
+                <button>View Details</button>
+            </div>
+        </div>
+
+        <div class="property-card" data-country="sri-lanka">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <div class="property-info">
+                <h3>Apartment</h3>
+                <p class="price">2,000,000 LKR</p>
+                <p>2 Beds • 2 Baths • 1500 Sqft</p>
+                <div class="filter-buttons">
+                    <button onclick="filterProperties('all')" class="active">All</button>
+                    <button onclick="filterProperties('sri-lanka')">Sri Lanka</button>
+                </div>
+                <button>View Details</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- APPLY FOR MORTGAGE SECTION -->
+<section class="mortgage">
+    <div class="mortgage-box">
+        <h2>Apply for Mortgage</h2>
+        <p>Fill the form and our team will contact you</p>
+
+        <form id="mortgageForm">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Email Address" required>
+
+            </div>
+
+            <div class="form-group">
+                <select name="country" required>
+
+                    <option value="">Select Country</option>
+                    <option value="uae">UAE</option>
+                    <option value="sri-lanka">Sri Lanka</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <input type="number" name="amount" placeholder="Mortgage Amount">
+
+            </div>
+
+            <button type="submit">Submit Application</button>
+        </form>
+    </div>
+</section>
+
+
+    
+<script src="script.js"></script>
+
+</body>
+</html>
